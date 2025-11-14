@@ -1,0 +1,871 @@
+@media (max-width: 1390px) {
+  section.battle .battleBgImg img.battlbg {
+    height: 440px;
+  }
+
+  section.about .headingBlock h2 {
+    font-size: 45px;
+    line-height: 50px;
+  }
+
+  section.about .row::after {
+    width: 270px;
+    height: 140px;
+    top: 30px;
+  }
+
+  section.about .row::before {
+    width: 270px;
+    height: 140px;
+    bottom: 0px;
+  }
+
+  section.about .headingBlock.block1 h2 {
+    margin-left: 30%;
+  }
+
+  section.about .headingBlock {
+    padding: 20px 0;
+  }
+
+  section.work .workImg {
+    padding-right: 30px;
+  }
+
+  section.imersive .battletxt p br {
+    display: none;
+  }
+
+  section.imersive .battletxt {
+    right: 40px;
+    z-index: 1;
+    top: 49px;
+    width: 39%;
+  }
+
+  section.d-box {
+    margin-top: -177px;
+  }
+
+  section.d-box .d-wraperBox {
+    width: 85%;
+  }
+
+  section.d-box .d-wraperBox .d-boxImg {
+    padding: 50px 160px 50px 50px;
+  }
+
+  section.tailor .tailorcontainer .tailLeftImg img {
+    height: 460px;
+  }
+
+  section.tailor .tailorcontainer {
+    padding-left: 20px;
+  }
+
+  section.story .ab-wraper {
+    width: 66%;
+  }
+
+  section.story {
+    padding: 60px 0 60px;
+  }
+}
+
+@media (max-width: 1280px) {
+  section.divider:before {
+    width: 3.5px;
+    right: 50px;
+    top: 19%;
+    height: 55%;
+  }
+
+  section.d-box .d-wraperBox {
+    width: 90%;
+  }
+
+  section.d-box .d-wraperBox .d-boxImg {
+    padding: 50px 100px 50px 50px;
+  }
+
+  section.d-box .d-wraperBox .d-boxImg img.img-fluid {
+    height: 480px;
+    width: 100%;
+    object-fit: cover;
+    object-position: top;
+  }
+
+  section.tailor .tailorcontainer .tailLeftImg img {
+    height: 440px;
+    height: 440px;
+  }
+
+  section.main_slider .banner_text {
+    bottom: 130px;
+    width: 46%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .siteBtn .p-btn {
+    width: 160px;
+    padding: 20px 10px;
+    font-size: 18px;
+  }
+
+  section.main_slider .banner_text {
+    bottom: 100px;
+    width: 56%;
+  }
+
+  section.battle .battleBgImg img.battlbg {
+    height: 410px;
+  }
+
+  section.about .row::before {
+    width: 200px;
+    height: 110px;
+    bottom: 0px;
+  }
+
+  section.about .row::after {
+    width: 200px;
+    height: 110px;
+    top: 10px;
+    right: 30px;
+  }
+
+  section.about .headingBlock {
+    padding: 14px 0;
+  }
+
+  section.about .headingBlock.block1 h2 {
+    margin-left: 25%;
+  }
+
+  section.about .row {
+    margin: 0px auto;
+  }
+
+  h3 {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  span.subheading {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  section.work .row {
+    margin: 0px auto;
+  }
+
+  .battletxt ul li span {
+    padding-left: 22px;
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .battletxt ul {
+    margin: 0;
+    gap: 6px;
+  }
+
+  section.d-box {
+    margin-top: -137px;
+  }
+
+  section.d-box .d-wraperBox {
+    width: 94%;
+  }
+
+  section.d-box .d-wraperBox .d-boxImg img.img-fluid {
+    height: 390px;
+  }
+
+  section.d-box .battletxt h3 {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  section.tailor .battletxt h3 {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  section.tailor .tailorcontainer .tailLeftImg img {
+    height: 340px;
+    width: 170px;
+  }
+
+  .ft-about p br {
+    display: none;
+  }
+
+  footer .row {
+    align-items: center;
+  }
+}
+
+@media (max-width: 860px) {
+  header .menuSec h4 {
+    font-size: 12px;
+  }
+
+  header .col-md-4.col-sm-6.colCenter {
+    padding: 0;
+  }
+
+  section.main_slider .banner_text h1 {
+    font-size: 60px;
+    line-height: 60px;
+  }
+
+  section.main_slider .banner_text h5 {
+    margin: 0 0 14px;
+  }
+
+  section.main_slider .banner_text {
+    bottom: 60px;
+    width: 50%;
+  }
+
+  section.main_slider .banner_text .siteBtn {
+    margin-left: 10px;
+  }
+
+  section.battle {
+    padding: 50px 0 0px;
+    margin-bottom: 20px;
+  }
+
+  section.divider:before {
+    right: 57px;
+    width: 1px;
+  }
+
+  section.about .headingBlock h2 {
+    font-size: 30px;
+    line-height: 38px;
+  }
+
+  section.about .row::before {
+    left: 0;
+  }
+
+  section.work {
+    padding-bottom: 80px;
+  }
+
+  section.work .battletxt h3 br {
+    display: none;
+  }
+
+  section.work .battletxt h3 {
+    font-size: 22px;
+    line-height: 33px;
+  }
+
+  section.imersive .battletxt {
+    top: 49px;
+    width: 50%;
+    right: 40px;
+  }
+
+  section.d-box .d-wraperBox .d-boxImg img.img-fluid {
+    height: 300px;
+  }
+
+  section.tailor .tailorcontainer {
+    padding-left: 0;
+  }
+
+  section.tailor .battletxt h3 br {
+    display: none;
+  }
+
+  p.introducing {
+    margin: 0 0 10px;
+  }
+
+  section.tailor .tailorcontainer .tailLeftImg img {
+    height: 190px;
+    width: 100px;
+    object-fit: contain;
+  }
+
+  section.tailor {
+    padding: 60px 0 30px;
+  }
+
+  footer.footerSec .ft-about p {
+    font-size: 15px;
+    line-height: 22px;
+    margin: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  section.divider:before {
+    right: 32px;
+    width: 1px;
+  }
+}
+
+@media (max-width: 480px) {
+  header .navigationwraper {
+    padding: 10px 14px;
+    z-index: 9999;
+    transform: translate(0px, -410px) !important;
+  }
+
+  .innerLogo {
+    display: table;
+    margin: 0px auto;
+  }
+
+  header .navigationwraper ul.hdLinks {
+    flex-direction: column;
+    gap: 12px;
+    font-size: 20px;
+    line-height: 24px;
+    margin: 30px 0 0;
+  }
+
+  header .navigationwraper ul.hdLinks li a {
+    font-size: 20px;
+    line-height: 30px;
+  }
+
+  header .menuSec {
+    padding: 20px 0;
+  }
+
+  header .menuSec h4 {
+    margin: 20px 0;
+  }
+
+  header .menuSec .headNav {
+    justify-content: flex-end;
+    align-items: center;
+  }
+
+  section.main_slider img.img-fluid.bannerImg {
+    height: 340px;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  section.main_slider .banner_text h1 {
+    font-size: 40px;
+    line-height: 40px;
+  }
+
+  section.main_slider .banner_text {
+    width: 100%;
+    position: unset;
+    padding-top: 60px;
+    padding-left: 20px;
+  }
+
+  section.main_slider .banner_text .siteBtn {
+    margin-left: 6px;
+  }
+
+  section.main_slider .banner_text h5 {
+    font-size: 15px;
+    padding-left: 5px;
+    margin-bottom: 7px;
+  }
+
+  h5 {
+    font-family: "bahnchrift";
+    font-weight: 400;
+    font-size: 20px;
+    padding-left: 8px;
+    margin-bottom: 15px;
+    margin-top: 12px;
+  }
+
+  section.main_slider .banner_text .go-down {
+    position: absolute;
+    right: 0;
+    left: 0;
+    margin: 0px auto;
+    display: table;
+  }
+
+  .siteBtn .p-btn {
+    font-size: 12px;
+    padding: 10px 0;
+    width: 100px;
+  }
+
+  section.main_slider .banner_text .go-down img {
+    width: 40px;
+  }
+
+  section.battle {
+    padding: 60px 0 0;
+  }
+
+  h3 {
+    font-size: 25px;
+    line-height: 35px;
+  }
+
+  span.subheading {
+    font-size: 15px;
+    line-height: 20px;
+  }
+
+  p {
+    font-size: 15px;
+    line-height: 20px;
+  }
+
+  section.battle .battletxt {
+    margin-bottom: 50px;
+    text-align: center;
+  }
+
+  section.divider:before {
+    display: none;
+  }
+
+  section.about {
+    padding: 20px 0 60px;
+  }
+
+  section.about .headingBlock h2 {
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  section.about .headingBlock.block1 h2 {
+    margin-left: 22%;
+  }
+
+  section.about .row::after {
+    width: 140px;
+    height: 90px;
+    top: -60px;
+  }
+
+  section.about .row::before {
+    width: 140px;
+    height: 80px;
+    bottom: -50px;
+  }
+
+  section.about .headingBlock {
+    padding: 5px 0;
+  }
+
+  section.work .workImg {
+    padding: 0px;
+  }
+
+  section.work .coleft {
+    padding: 20px 10px;
+  }
+
+  section.work:before {
+    width: 98%;
+    left: 0;
+    height: 50%;
+    bottom: 0;
+    opacity: 0.5;
+  }
+
+  section.work {
+    padding-bottom: 30px;
+  }
+
+  section.power .battletxt {
+    position: unset;
+  }
+
+  section#power .container-fluid.p-0 {
+    padding: 0px 16px !important;
+  }
+
+  section.imersive .battletxt {
+    position: unset;
+    text-align: center;
+    width: 100%;
+  }
+
+  section.d-box .d-wraperBox {
+    width: auto;
+    margin: 0px auto;
+  }
+
+  section.d-box .container-fluid.p-0 {
+    padding: 0px 16px !important;
+  }
+
+  section.d-box {
+    margin: 0;
+    padding-top: 40px;
+  }
+
+  section.d-box .d-wraperBox .d-boxImg {
+    padding: 20px;
+  }
+
+  section.tailor .battletxt h3 br {
+    display: none;
+  }
+
+  section.tailor .battletxt h3 {
+    font-size: 25px;
+    line-height: 35px;
+  }
+
+  section.tailor .tailorcontainer .battletxt {
+    margin-top: 40px;
+  }
+
+  section.tailor .tailorcontainer .tailLeftImg img {
+    position: unset;
+    margin-top: 20px;
+    height: auto;
+  }
+
+  section.tailor {
+    padding-bottom: 20px;
+  }
+
+  section.subs .subswraper form {
+    width: 90%;
+  }
+
+  section.subs {
+    padding: 40px 0 30px;
+  }
+
+  footer.footerSec .ft-links ul {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 10px 0 30px;
+  }
+
+  footer.footerSec .ftlog {
+    margin: 30px 0;
+  }
+
+  footer.footerSec {
+    padding: 20px 0;
+    text-align: center;
+  }
+
+  footer.footerSec .ft-about p b {
+    display: block;
+    margin-bottom: 8px;
+  }
+
+  footer.footerSec .ftlog ul {
+    justify-content: center;
+    margin-top: 30px;
+  }
+
+  header .menuSec .row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  footer.footerSec .goUpBt {
+    margin-bottom: 30px;
+    margin-top: 80px;
+  }
+
+  header .menuSec .row .col-md-4.col-sm-6.colCenter {
+    display: none;
+  }
+
+  header .menuSec .row .col-md-4.col-sm-6.col-xs-6 {
+    width: 100%;
+  }
+
+  section.d-box .battletxt h3 {
+    font-size: 25px;
+    line-height: 35px;
+  }
+
+  section.tailor {
+    padding-top: 40px;
+  }
+
+  header .navigationwraper .row {
+    display: flex;
+  }
+
+  /* Aboout page css  */
+
+  section.story {
+    padding: 30px 0;
+  }
+
+  body.about-page:after {
+    display: none;
+  }
+
+  section.story .ab-wraper {
+    width: auto;
+  }
+
+  section.story .ab-wraper span.suheading {
+    font-size: 16px;
+    line-height: 24px;
+    margin-bottom: 12px;
+  }
+
+  section.story p {
+    line-height: 20px;
+  }
+
+  section.story .ab-wraper .users {
+    width: 100%;
+  }
+
+  section.story .ab-wraper .siteBtn a.p-btn {
+    font-size: 14px;
+    width: 200px;
+    padding: 16px 0;
+  }
+
+  section.battle .battleBgImg {
+    position: unset;
+    display: table;
+    margin: 0px auto;
+    margin-top: 40px;
+  }
+
+  section.battle .battleBgImg img.battlbg {
+    height: auto;
+    display: table;
+    margin: 0px auto;
+    width: auto;
+  }
+
+  .battletxt ul li span {
+    display: inline-block;
+  }
+
+  .battletxt ul li span {
+    display: inline-block;
+  }
+
+  section.about .headingBlock.block2 {
+    text-align: right;
+  }
+
+  section.battle .row {
+    padding-bottom: 50px;
+  }
+
+  section.about .row::after {
+    width: 100px;
+    height: 60px;
+    top: 0px;
+    right: 20px;
+  }
+
+  section.about .row::before {
+    width: 100px;
+    height: 60px;
+    bottom: -10px;
+    left: 20px;
+  }
+
+  section.d-box .battletxt {
+    text-align: center;
+  }
+
+  section.d-box .d-wraperBox .d-boxImg img.img-fluid {
+    height: auto;
+  }
+
+  section.tailor .tailorcontainer {
+    text-align: center;
+  }
+
+  section.tailor .battletxt {
+    text-align: center;
+  }
+
+  section.tailor .battletxt p br {
+    display: none;
+  }
+
+  /* Make the container a flex container */
+  .footerSec .container .row {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  /* Reorder columns */
+  .footerSec .col-lg-4 {
+    order: 2;
+  }
+
+  .footerSec .col-lg-4:nth-child(1) {
+    order: 3;
+  }
+
+  .footerSec .col-lg-4:nth-child(2) {
+    order: 1;
+  }
+
+  header .menu-content ul {
+    text-align: left;
+    gap: 20px;
+    padding-top: 30px;
+    padding-left: 10px;
+  }
+
+  .menu-content ul li a {
+    font-size: 14px;
+    line-height: 24px;
+  }
+
+  .menu-content ul li {
+    padding: 0;
+  }
+}
+
+@media (max-width: 390px) {
+  section.main_slider img.img-fluid.bannerImg {
+    height: 250px;
+  }
+
+  section.main_slider .banner_text h1 {
+    font-size: 30px;
+    line-height: 30px;
+  }
+
+  section.main_slider .banner_text .go-down img {
+    width: 30px;
+  }
+
+  .siteBtn .p-btn {
+    font-size: 11px;
+    padding: 6px 0;
+    width: 90px;
+  }
+
+  section.main_slider .banner_text {
+    position: absolute;
+    bottom: 23%;
+    padding-top: 0;
+  }
+
+  section.main_slider .banner_text .go-down {
+    position: absolute;
+    bottom: -27%;
+  }
+
+  section.main_slider:before {
+    height: 1px;
+  }
+
+  section.battle .row {
+    padding: 0;
+    margin: 0px auto;
+  }
+
+  section.work:before {
+    width: 91%;
+    height: 50%;
+    background-size: 100% 100%;
+  }
+
+  section.imersive .battletxt h3 {
+    font-size: 20px;
+    line-height: 33px;
+  }
+
+  section.d-box .battletxt h3 {
+    font-size: 20px;
+    line-height: 32px;
+    margin-bottom: 10px;
+  }
+
+  .battletxt ul li span:before {
+    position: absolute;
+    left: 0;
+    top: 11px;
+  }
+
+  .battletxt ul li span {
+    padding-left: 12px;
+    font-size: 14px;
+    line-height: 26px;
+  }
+
+  section.tailor .battletxt h3 {
+    font-size: 22px;
+    line-height: 32px;
+  }
+
+  section.tailor .tailorcontainer .tailLeftImg img {
+    width: 60%;
+    margin: 0px auto;
+  }
+
+  section.tailor .tailorcontainer .tailLeftImg {
+    margin: 40px 0 20px;
+  }
+  section.about .row::after {
+    width: 70px;
+    height: 40px;
+    top: 4px;
+  }
+
+  section.about .row::before {
+    width: 70px;
+    height: 40px;
+    left: 11px;
+    bottom: 10px;
+  }
+
+  section.about .headingBlock h2 {
+    font-size: 16px;
+    line-height: 28px;
+  }
+
+  section.about {
+    padding: 20px 0 20px;
+  }
+
+  .battletxt ul li span {
+    line-height: 20px;
+    opacity: 1;
+    display: inline;
+    font-size: 16px;
+  }
+
+  section.work .battletxt {
+    text-align: center;
+  }
+
+  section.work .battletxt ul li {
+    display: inline-block;
+  }
+
+  footer.footerSec .footerBorrderImg img {
+    height: 22px;
+    object-fit: cover;
+  }
+
+  footer.footerSec .footerBorrderImg {
+    margin-bottom: 20px;
+  }
+  section.d-box {
+    padding-top: 0px;
+  }
+}
